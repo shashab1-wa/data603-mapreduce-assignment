@@ -1,6 +1,6 @@
 """
 DATA 603 - Assignment 2: MapReduce
-Author: [Your Name]
+Author: shashank dev
 Date of Birth: January 4, 1998
 
 Book Selected: Harry Potter and the Sorcerer's Stone (Book 1)
